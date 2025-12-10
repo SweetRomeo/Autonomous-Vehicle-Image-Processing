@@ -29,3 +29,6 @@ pwd
 %runcell -i 0 C:/Users/berke/.spyder-py3/temp.py
 cv2
 %runcell -i 0 C:/Users/berke/.spyder-py3/temp.py
+
+## ---(Thu Dec 11 02:06:03 2025)---
+%runfile C:/Users/berke/.spyder-py3/temp.py --wdir
